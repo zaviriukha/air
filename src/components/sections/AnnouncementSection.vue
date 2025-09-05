@@ -11,7 +11,7 @@ function onExpand(px) {
 </script>
 
 <template>
-  <section class="bg-white mx-auto relative overflow-hidden">
+  <section class="bg-white mx-auto relative overflow-hidden" data-theme="light">
     <div
       class="w-full h-[140px] [background-image:url('/tetris.svg')] bg-repeat-x [background-position:0_100%] bg-[length:1440px_140px]"
     ></div>

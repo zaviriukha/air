@@ -1,5 +1,5 @@
 <template>
-  <section class="bg-white py-[120px]">
+  <section class="bg-white py-[120px]" data-theme="light">
     <div class="md:hidden px-5">
       <Swiper
         :modules="[Keyboard, A11y]"

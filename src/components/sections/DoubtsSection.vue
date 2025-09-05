@@ -105,7 +105,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <section class="bg-black mx-auto relative overflow-hidden">
+  <section class="bg-black mx-auto relative overflow-hidden" data-theme="dark">
     <div
       ref="area"
       class="relative z-10 mx-auto w-full max-w-[1444px] h-[885px] overflow-hidden px-[258px] pt-[135px] pb-[293px]"

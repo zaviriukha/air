@@ -1,5 +1,5 @@
 <template>
-  <section class="bg-black mx-auto relative overflow-hidden">
+  <section class="bg-black mx-auto relative overflow-hidden" data-theme="dark">
     <div
       aria-hidden="true"
       class="absolute pointer-events-none z-0 left-1/2 top-[-32%] w-full h-[1200px] bg-no-repeat bg-[length:100%_100%] [background-image:url('/lines.svg')] [transform:translate(calc(-50%_+_-5px),_-49px)] lg:top-[-28%] lg:h-[1000px] lg:[transform:translate(calc(-50%_+_-8px),_-40px)] md:top-[-24%] md:h-[900px] md:[transform:translate(calc(-50%_+_-12px),_-36px)] sm:top-[-22%] sm:h-[760px] sm:[transform:translate(calc(-50%_+_-16px),_-28px)]"
