@@ -1,7 +1,6 @@
 <template>
   <div class="[perspective:1000px] will-change-transform mr-[30px]">
     <a
-      href="#what-is-this"
       class="glass-btn inline-flex items-center justify-between w-[271px] h-[87px] rounded-[16px] px-[20px] py-[16px] transform-gpu transition-transform duration-300 ease-[cubic-bezier(.22,.61,.36,1)] hover:[transform:translateY(-1px)_translateZ(16px)_scale(1.035)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
     >
       <span class="text-[#FFE2F9] text-[21px] font-semibold uppercase leading-none">

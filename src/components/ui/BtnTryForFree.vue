@@ -1,7 +1,6 @@
 <template>
   <a
     ref="btn"
-    href="#try-for-free"
     aria-label="Try for free"
     class="absolute right-[161px] bottom-[57px] lg:!right-[120px] lg:!bottom-[48px] md:!right-[56px] md:!bottom-[40px] md:!w-[128px] md:!h-[128px] grid place-items-center w-[145px] h-[145px] rounded-full bg-[#2E59E7] hover:bg-[#2850CD] text-white text-[12px] font-semibold uppercase tracking-[0.12em] whitespace-nowrap transform-gpu transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
   >

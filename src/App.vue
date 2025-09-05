@@ -3,7 +3,7 @@ import AppNav from './components/AppNav.vue'
 import HeroSection from './components/sections/HeroSection.vue'
 import AnnouncementSection from './components/sections/AnnouncementSection.vue'
 import DoubtsSection from './components/sections/DoubtsSection.vue'
-import SliderSection from "./components/sections/SliderSection.vue";
+import SliderSection from './components/sections/SliderSection.vue'
 </script>
 
 <template>
@@ -13,7 +13,7 @@ import SliderSection from "./components/sections/SliderSection.vue";
       <HeroSection />
       <AnnouncementSection />
       <DoubtsSection />
-      <SliderSection/>
+      <SliderSection />
     </main>
   </div>
 </template>
