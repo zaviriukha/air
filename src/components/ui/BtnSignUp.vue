@@ -1,10 +1,15 @@
 <template>
   <a
-      :href="href"
-      ref="button"
-      class="gsap-stroke-btn relative inline-flex items-center justify-center h-[55px] min-w-[145px] px-[28px] rounded-[10px] font-bold uppercase tracking-[0.12em] leading-none whitespace-nowrap overflow-hidden select-none focus-visible:outline-none"
-      :class="[ 'transition-colors', dark ? 'focus-visible:ring-2 focus-visible:ring-white/40' : 'focus-visible:ring-2 focus-visible:ring-black/20' ]"
-      :style="styleVars"
+    :href="href"
+    ref="button"
+    class="gsap-stroke-btn relative inline-flex items-center justify-center h-[55px] min-w-[145px] px-[28px] rounded-[10px] font-bold uppercase tracking-[0.12em] leading-none whitespace-nowrap overflow-hidden select-none focus-visible:outline-none"
+    :class="[
+      'transition-colors',
+      dark
+        ? 'focus-visible:ring-2 focus-visible:ring-white/40'
+        : 'focus-visible:ring-2 focus-visible:ring-black/20',
+    ]"
+    :style="styleVars"
   >
     <span class="button__flair pointer-events-none absolute inset-0"></span>
     <span class="button__label relative z-[1] whitespace-nowrap">{{ label }}</span>
@@ -17,23 +22,23 @@ import { gsap } from 'gsap'
 
 const props = defineProps({
   label: { type: String, default: 'Sign Up' },
-  href:  { type: String, default: '#signup' },
-  dark:  { type: Boolean, default: true } // <- керуємо темою ззовні
+  href: { type: String, default: '#signup' },
+  dark: { type: Boolean, default: true }, // <- керуємо темою ззовні
 })
 
 const styleVars = computed(() => {
   return props.dark
-      ? {
+    ? {
         '--btn-fg': '#FFFFFF',
         '--btn-border': '#FFFFFF',
         '--btn-hover': '#888888',
-        '--btn-flair': '#FFFFFF'
+        '--btn-flair': '#FFFFFF',
       }
-      : {
+    : {
         '--btn-fg': '#000000',
         '--btn-border': '#000000',
         '--btn-hover': '#6B6B6B',
-        '--btn-flair': '#000000'
+        '--btn-flair': '#000000',
       }
 })
 
@@ -65,7 +70,8 @@ onMounted(() => {
   enterHandler = (e) => {
     const rect = el.getBoundingClientRect()
     const { x, y } = getXY(e, rect)
-    xSet(x); ySet(y)
+    xSet(x)
+    ySet(y)
     gsap.to(flair, { scale: 1, duration: 0.4, ease: 'power2.out' })
   }
 
@@ -133,7 +139,9 @@ onBeforeUnmount(() => {
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .button__flair { display: none; }
+    .button__flair {
+      display: none;
+    }
   }
 }
 </style>

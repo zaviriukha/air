@@ -37,14 +37,14 @@ function onLeave() {
       :style="{ backgroundImage: `url(${props.img})`, backgroundSize: '322px 321px' }"
     >
       <span
-        class="absolute inset-0 flex items-center justify-center text-white text-[34px] font-semibold leading-none z-[11]"
+        class="absolute inset-0 flex items-center justify-center text-white text-[34px] font-semibold leading-none lg:z-[11]"
       >
         {{ props.label }}
       </span>
 
       <div
         ref="panel"
-        class="absolute left-1/2 -translate-x-1/2 top-1/2 z-[10] w-[321px] px-[33px] pb-[86px] pt-[45px] bg-black text-white shadow-lg transform-gpu transition-all duration-300 ease-out"
+        class="absolute left-1/2 -translate-x-1/2 lg:top-1/2 top-[185px] z-[10] w-[321px] px-[33px] lg:pb-[86px] pb-[40px] pt-[45px] bg-black text-white shadow-lg transform-gpu transition-all duration-300 ease-out"
         :class="show ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-1 pointer-events-none'"
         aria-hidden="!show"
       >

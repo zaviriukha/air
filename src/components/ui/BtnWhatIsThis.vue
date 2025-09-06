@@ -88,3 +88,4 @@ $grad-hover: linear-gradient(45deg, #62ffa6 0%, #5bb0ff 35%, #a8c8ff 65%, #2e6bf
   }
 }
 </style>
+<script setup lang="ts"></script>

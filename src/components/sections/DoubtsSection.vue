@@ -1,5 +1,6 @@
 <script setup lang="js">
 import { ref, onMounted, onBeforeUnmount } from 'vue'
+import SimpleBtn from "../ui/mobile/SimpleBtn.vue";
 
 const area = ref(null)
 const badge = ref(null)
@@ -108,20 +109,31 @@ onBeforeUnmount(() => {
   <section class="bg-black mx-auto relative overflow-hidden" data-theme="dark">
     <div
       ref="area"
-      class="relative z-10 mx-auto w-full max-w-[1444px] h-[885px] overflow-hidden px-[258px] pt-[135px] pb-[293px]"
+      class="flex flex-col items-center relative z-10 mx-auto w-full max-w-[1444px] xl:h-[885px]  overflow-hidden xl:px-[258px] lg:px-[80px] px-[50px] lg:pt-[135px] pt-[60px] xl:pb-[293px] pb-[193px]"
       @pointerenter="onEnter"
       @pointermove="onMove"
       @pointerleave="onLeave"
     >
-      <h2 class="text-white text-[111px] leading-none text-center">
+      <h2 class="text-white lg:text-[111px] text-[54px] leading-none text-center">
         Still Not Sure What Results Can You Expect?
       </h2>
       <h3
-        class="text-white/80 text-[22px] leading-none text-center font-medium pt-[35px] px-[169px]"
+        class="text-white/80 lg:text-[22px] text-[14px] leading-none text-center font-medium pt-[35px] md:px-[169px] px-4 lg:mb-0 mb-[36px]"
       >
         Find out how many views AI Metadata Translation can bring to your channel, and how much time
         it saves!
       </h3>
+      <SimpleBtn
+          variant="filled"
+          label="read more"
+          href="#try"
+          bg="#0B42FF"
+          border="#0B42FF"
+          text="#FFFFFF"
+          :show-arrow="false"
+          height-class="h-[65px]"
+          class="lg:hidden block"
+      />
 
       <div
         ref="badge"

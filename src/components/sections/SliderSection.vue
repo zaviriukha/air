@@ -1,50 +1,47 @@
 <template>
-  <section class="bg-white py-[120px]" data-theme="light">
-    <div class="md:hidden px-5">
+  <section class="bg-white py-[120px] md:pt-[80px] mt:pb-[120px]" data-theme="light">
+    <div class="lg:hidden px-5">
       <Swiper
-        :modules="[Keyboard, A11y]"
-        direction="horizontal"
-        :slides-per-view="0.88"
-        :space-between="16"
-        :speed="500"
-        :centered-slides="true"
-        keyboard
-        class="w-full"
-        :initial-slide="0"
-        @slideChange="onMobileChange"
+          :modules="[Keyboard, A11y]"
+          direction="horizontal"
+          :slides-per-view="'auto'"
+          :space-between="16"
+          :slides-offset-before="16"
+          :slides-offset-after="16"
+          :speed="500"
+          :centered-slides="false"
+          keyboard
+          class="w-full overflow-visible"
+          :initial-slide="0"
+          @slideChange="onMobileChange"
       >
-        <SwiperSlide v-for="s in slides" :key="`m-${s.id}`">
+        <SwiperSlide
+            v-for="s in slides"
+            :key="`m-${s.id}`"
+            class="!w-[317px] !flex-shrink-0"
+        >
           <article
-            class="rounded-[20px] border border-black/70 p-6 shadow-[0_0_0_1px_rgba(0,0,0,0.02)] bg-white"
+              class="rounded-[20px] border-2 border-black px-[30px] pt-[60px] pb-[68px] bg-white w-full h-[397px]"
           >
             <div class="mb-6">
-              <div
-                class="h-[44px] w-[44px] grid place-items-center rounded-full border border-black text-[14px] font-medium"
-              >
+              <div class="h-[53px] w-[53px] grid place-items-center rounded-full border-2 border-black text-[16px] font-bold">
                 {{ s.id }}
               </div>
             </div>
-            <h3 class="text-[20px] font-semibold leading-tight mb-4">
-              {{ s.title }}
-            </h3>
-            <p class="text-[14px] leading-[1.6] text-[#4B4B4B]">
-              {{ s.text }}
-            </p>
+            <h3 class="text-[22px] font-semibold leading-tight mb-4">{{ s.title }}</h3>
+            <p class="text-[16px] leading-[1.6] text-black">{{ s.text }}</p>
           </article>
         </SwiperSlide>
       </Swiper>
 
       <div class="mt-6 flex justify-center">
         <div class="w-[188px] h-[8px] rounded-full bg-neutral-200 relative overflow-hidden">
-          <div
-            class="absolute inset-y-0 left-0 bg-[#2D5BFF] transition-all duration-300"
-            :style="{ width: mobileFill }"
-          />
+          <div class="absolute inset-y-0 left-0 bg-[#2D5BFF] transition-all duration-300" :style="{ width: mobileFill }" />
         </div>
       </div>
     </div>
 
-    <div class="relative mx-auto max-w-[1137px] pl-[65px] h-auto lg:h-[600px] hidden md:block">
+    <div class="relative mx-auto max-w-[1137px] pl-[65px] h-auto lg:h-[600px] hidden lg:block">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
         <div class="relative">
           <div

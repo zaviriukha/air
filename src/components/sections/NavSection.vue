@@ -1,29 +1,35 @@
 <template>
   <header
-      :class="[
+    :class="[
       'fixed inset-x-0 top-0 z-50 transition-colors duration-300',
-      theme === 'dark' ? 'bg-black text-white border-b border-[#4E4E4E]' : 'bg-white text-black border-b border-[#E5E5E5]'
+      theme === 'dark'
+        ? 'bg-black text-white border-b border-[#4E4E4E]'
+        : 'bg-white text-black border-b border-[#E5E5E5]',
     ]"
-      role="banner"
+    role="banner"
   >
     <div
-        class="mx-auto w-full h-[90px] flex items-center justify-between pl-[180px] pt-[18px] pb-[17px] pr-[57px]"
+      class="mx-auto w-full h-[90px] flex items-center justify-between xl:pl-[180px] lg:px-[50px] pt-[18px] pb-[17px] xl:pr-[57px]"
     >
       <div class="flex items-center gap-3">
         <a href="/" class="h-[42px] w-[312px] block">
-          <img v-if="theme==='dark'" src="/logo.svg" alt="Logo" />
+          <img v-if="theme === 'dark'" src="/logo.svg" alt="Logo" />
           <img v-else src="/logo-dark.svg" alt="Logo" />
         </a>
       </div>
 
       <div class="flex items-center">
-        <nav class="hidden xl:block pr-[96px]">
-          <ul class="flex items-center gap-[26px]">
+        <nav class="hidden lg:block xl:pr-[96px] lg:pr-[25px]">
+          <ul class="flex items-center xl:gap-[26px] gap-[16px]">
             <li v-for="item in items" :key="item.href">
               <a
-                  :href="item.href"
-                  class="uppercase text-xs transition-colors"
-                  :class="theme==='dark' ? 'text-white hover:text-[#D3D3D3]' : 'text-black hover:text-[#6B6B6B]'"
+                :href="item.href"
+                class="uppercase text-xs transition-colors"
+                :class="
+                  theme === 'dark'
+                    ? 'text-white hover:text-[#D3D3D3]'
+                    : 'text-black hover:text-[#6B6B6B]'
+                "
               >
                 {{ item.label }}
               </a>
@@ -33,13 +39,17 @@
 
         <div class="flex items-center gap-[22px]">
           <a
-              href="#login"
-              class="uppercase text-base font-bold transition-colors"
-              :class="theme==='dark' ? 'text-white hover:text-[#888888]' : 'text-black hover:text-[#6B6B6B]'"
+            href="#login"
+            class="uppercase text-base font-bold transition-colors"
+            :class="
+              theme === 'dark'
+                ? 'text-white hover:text-[#888888]'
+                : 'text-black hover:text-[#6B6B6B]'
+            "
           >
             Login
           </a>
-          <BtnSignUp :dark="theme==='dark'"/>
+          <BtnSignUp :dark="theme === 'dark'" />
         </div>
       </div>
     </div>
@@ -55,7 +65,7 @@ const items = [
   { href: '#how', label: 'How it works' },
   { href: '#cases', label: 'Cases' },
   { href: '#pricing', label: 'Pricing' },
-  { href: '#faq', label: 'FAQ' }
+  { href: '#faq', label: 'FAQ' },
 ]
 
 const theme = ref('dark')
