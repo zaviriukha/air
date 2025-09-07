@@ -2,7 +2,7 @@
   <a
     :href="href"
     ref="button"
-    class="gsap-stroke-btn relative inline-flex items-center justify-center h-[55px] min-w-[145px] px-[28px] rounded-[10px] font-bold uppercase tracking-[0.12em] leading-none whitespace-nowrap overflow-hidden select-none focus-visible:outline-none"
+    class="gsap-stroke-btn bg-transparent relative inline-flex items-center justify-center lg:h-[55px] h-[40px] lg:min-w-[145px] min-w-[100px] lg:px-[28px] px-[18px] rounded-[10px] font-bold uppercase leading-none whitespace-nowrap overflow-hidden select-none focus-visible:outline-none"
     :class="[
       'transition-colors',
       dark
@@ -106,9 +106,6 @@ onBeforeUnmount(() => {
 
 <style scoped lang="scss">
 .gsap-stroke-btn {
-  background: transparent;
-  border-radius: 10px;
-
   color: var(--btn-fg);
   border: 1px solid var(--btn-border);
 

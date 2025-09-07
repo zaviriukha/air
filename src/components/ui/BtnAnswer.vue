@@ -1,13 +1,11 @@
 <template>
   <a
-    :href="href"
+      :href="props.href"
     ref="button"
-    class="gsap-stroke-btn relative inline-flex items-center justify-center h-[70px] min-w-[276px] px-[66px] py-[24px] rounded-[10px] border border-[#0B42FF] bg-[#0B42FF] font-bold uppercase tracking-[0.12em] leading-none whitespace-nowrap overflow-hidden select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+    class="gsap-stroke-btn relative inline-flex items-center justify-center h-[70px] min-w-[276px] px-[66px] py-[24px] rounded-[10px]  bg-[#0B42FF] font-bold uppercase leading-none whitespace-nowrap overflow-hidden select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
   >
     <span class="button__flair pointer-events-none absolute inset-0"></span>
-    <span class="button__label relative z-[1] whitespace-nowrap text-white hover:text-black">{{
-      label
-    }}</span>
+    <span class="button__label relative z-[1] whitespace-nowrap text-white hover:text-black">{{ props.label }}</span>
   </a>
 </template>
 
@@ -84,7 +82,6 @@ onBeforeUnmount(() => {
 
 <style scoped lang="scss">
 .gsap-stroke-btn {
-  border-radius: 10px;
 
   .button__flair {
     transform: scale(0);

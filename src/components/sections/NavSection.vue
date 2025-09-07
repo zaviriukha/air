@@ -19,7 +19,7 @@
       </div>
 
       <div class="flex items-center">
-        <nav class="hidden lg:block xl:pr-[96px] lg:pr-[25px]">
+        <nav class="xl:pr-[96px] lg:pr-[25px]">
           <ul class="flex items-center xl:gap-[26px] gap-[16px]">
             <li v-for="item in items" :key="item.href">
               <a
