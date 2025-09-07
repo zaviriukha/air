@@ -2,29 +2,27 @@
   <section class="bg-white py-[120px] md:pt-[80px] mt:pb-[120px]" data-theme="light">
     <div class="lg:hidden px-5">
       <Swiper
-          :modules="[Keyboard, A11y]"
-          direction="horizontal"
-          :slides-per-view="'auto'"
-          :space-between="16"
-          :slides-offset-before="16"
-          :slides-offset-after="16"
-          :speed="500"
-          :centered-slides="false"
-          keyboard
-          class="w-full overflow-visible"
-          :initial-slide="0"
-          @slideChange="onMobileChange"
+        :modules="[Keyboard, A11y]"
+        direction="horizontal"
+        :slides-per-view="'auto'"
+        :space-between="16"
+        :slides-offset-before="16"
+        :slides-offset-after="16"
+        :speed="500"
+        :centered-slides="false"
+        keyboard
+        class="w-full overflow-visible"
+        :initial-slide="0"
+        @slideChange="onMobileChange"
       >
-        <SwiperSlide
-            v-for="s in slides"
-            :key="`m-${s.id}`"
-            class="!w-[317px] !flex-shrink-0"
-        >
+        <SwiperSlide v-for="s in slides" :key="`m-${s.id}`" class="!w-[317px] !flex-shrink-0">
           <article
-              class="rounded-[20px] border-2 border-black px-[30px] pt-[60px] pb-[68px] bg-white w-full h-[397px]"
+            class="rounded-[20px] border-2 border-black px-[30px] pt-[60px] pb-[68px] bg-white w-full h-[397px]"
           >
             <div class="mb-6">
-              <div class="h-[53px] w-[53px] grid place-items-center rounded-full border-2 border-black text-[16px] font-bold">
+              <div
+                class="h-[53px] w-[53px] grid place-items-center rounded-full border-2 border-black text-[16px] font-bold"
+              >
                 {{ s.id }}
               </div>
             </div>
@@ -36,7 +34,10 @@
 
       <div class="mt-6 flex justify-center">
         <div class="w-[188px] h-[8px] rounded-full bg-neutral-200 relative overflow-hidden">
-          <div class="absolute inset-y-0 left-0 bg-[#2D5BFF] transition-all duration-300" :style="{ width: mobileFill }" />
+          <div
+            class="absolute inset-y-0 left-0 bg-[#2D5BFF] transition-all duration-300"
+            :style="{ width: mobileFill }"
+          />
         </div>
       </div>
     </div>

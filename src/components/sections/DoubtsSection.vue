@@ -1,6 +1,6 @@
 <script setup lang="js">
 import { ref, onMounted, onBeforeUnmount } from 'vue'
-import SimpleBtn from "../ui/mobile/SimpleBtn.vue";
+import SimpleBtn from '../ui/mobile/SimpleBtn.vue'
 
 const area = ref(null)
 const badge = ref(null)
@@ -109,7 +109,7 @@ onBeforeUnmount(() => {
   <section class="bg-black mx-auto relative overflow-hidden" data-theme="dark">
     <div
       ref="area"
-      class="flex flex-col items-center relative z-10 mx-auto w-full max-w-[1444px] xl:h-[885px]  overflow-hidden xl:px-[258px] lg:px-[80px] px-[50px] lg:pt-[135px] pt-[60px] xl:pb-[293px] pb-[193px]"
+      class="flex flex-col items-center relative z-10 mx-auto w-full max-w-[1444px] xl:h-[885px] overflow-hidden xl:px-[258px] lg:px-[80px] px-[50px] lg:pt-[135px] pt-[60px] xl:pb-[293px] pb-[193px]"
       @pointerenter="onEnter"
       @pointermove="onMove"
       @pointerleave="onLeave"
@@ -124,15 +124,15 @@ onBeforeUnmount(() => {
         it saves!
       </h3>
       <SimpleBtn
-          variant="filled"
-          label="read more"
-          href="#try"
-          bg="#0B42FF"
-          border="#0B42FF"
-          text="#FFFFFF"
-          :show-arrow="false"
-          height-class="h-[65px]"
-          class="lg:hidden block"
+        variant="filled"
+        label="read more"
+        href="#try"
+        bg="#0B42FF"
+        border="#0B42FF"
+        text="#FFFFFF"
+        :show-arrow="false"
+        height-class="h-[65px]"
+        class="lg:hidden block"
       />
 
       <div
